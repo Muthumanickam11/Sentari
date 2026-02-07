@@ -76,3 +76,24 @@
 2026-02-07 23:32:46 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
 2026-02-07 23:32:46 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
 2026-02-07 23:32:46 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 23:33:39 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 23:33:39 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 23:33:39 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 23:33:40 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 23:33:40 | WARNING  | app.memory.vector_memory:__init__:14 - AI is disabled (missing OPENAI_API_KEY). VectorMemory will not be initialized.
+2026-02-07 23:33:40 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 23:33:40 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 23:33:40 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 23:33:40 | WARNING  | app.main:startup_event:38 - CRITICAL: Missing required API keys: OPENAI_API_KEY
+2026-02-07 23:33:40 | WARNING  | app.main:startup_event:39 - Please update your .env file to enable full AI functionality.
+2026-02-07 23:33:40 | INFO     | app.main:startup_event:43 - Optional Pinecone Status: Not Configured
+2026-02-07 23:38:35 | INFO     | app.api.chat:chat_endpoint:11 - Received chat request: hi
+2026-02-07 23:38:35 | INFO     | app.agents.agent_controller:process_user_input:20 - Processing input for user user_123: hi
+2026-02-07 23:38:35 | WARNING  | app.memory.vector_memory:search_memory:59 - VectorMemory not initialized. Returning empty search results.
+2026-02-07 23:38:35 | INFO     | app.agents.planner:generate_plan:14 - Generating plan for: hi
+2026-02-07 23:38:35 | WARNING  | app.memory.vector_memory:add_memory:50 - VectorMemory not initialized. Skipping add_memory.
+2026-02-07 23:38:48 | INFO     | app.api.chat:chat_endpoint:11 - Received chat request: ok
+2026-02-07 23:38:48 | INFO     | app.agents.agent_controller:process_user_input:20 - Processing input for user user_123: ok
+2026-02-07 23:38:48 | WARNING  | app.memory.vector_memory:search_memory:59 - VectorMemory not initialized. Returning empty search results.
+2026-02-07 23:38:48 | INFO     | app.agents.planner:generate_plan:14 - Generating plan for: ok
+2026-02-07 23:38:48 | WARNING  | app.memory.vector_memory:add_memory:50 - VectorMemory not initialized. Skipping add_memory.
