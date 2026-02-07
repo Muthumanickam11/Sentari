@@ -1,0 +1,78 @@
+2026-02-07 22:10:29 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:10:41 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:25:44 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:25:46 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:29:53 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:29:53 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:31:49 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:31:49 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:33:26 | INFO     | app.llm.llm_client:__init__:14 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:33:27 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:33:30 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:33:30 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:33:30 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:33:30 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:33:30 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:35:50 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:35:50 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:35:50 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:35:54 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:35:54 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:35:54 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:35:54 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:35:54 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:45:04 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:45:04 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:45:07 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:45:12 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:45:12 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:45:12 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:45:12 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:45:12 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:45:24 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:45:24 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:45:24 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:45:28 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:45:28 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:45:28 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:45:28 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:45:28 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:45:45 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:45:45 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:45:45 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 22:45:45 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:45:50 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:45:50 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:45:50 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:45:50 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:45:50 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:45:59 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:45:59 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:45:59 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 22:45:59 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:46:03 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:46:03 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:46:03 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:46:03 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:46:03 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:46:03 | WARNING  | app.main:startup_event:38 - CRITICAL: Missing required API keys: OPENAI_API_KEY
+2026-02-07 22:46:03 | WARNING  | app.main:startup_event:39 - Please update your .env file to enable full AI functionality.
+2026-02-07 22:46:03 | INFO     | app.main:startup_event:43 - Optional Pinecone Status: Not Configured
+2026-02-07 22:58:42 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 22:58:42 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 22:58:42 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 22:58:43 | INFO     | app.memory.short_term:__init__:8 - Initialized ShortTermMemory
+2026-02-07 22:58:45 | ERROR    | app.memory.vector_memory:_create_new:41 - Error creating new vector memory index: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-02-07 22:58:45 | ERROR    | app.memory.vector_memory:__init__:18 - Failed to initialize VectorMemory: Error code: 401 - {'error': {'message': "You didn't provide an API key. You need to provide your API key in an Authorization header using Bearer auth (i.e. Authorization: Bearer YOUR_KEY), or as the password field (with blank username) if you're accessing the API from your browser and are prompted for a username and password. You can obtain an API key from https://platform.openai.com/account/api-keys.", 'type': 'invalid_request_error', 'param': None, 'code': None}}. AI features will be limited until fixed.
+2026-02-07 22:58:45 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: get_current_time
+2026-02-07 22:58:45 | INFO     | app.tools.tool_registry:register_tool:12 - Registered tool: calculator
+2026-02-07 22:58:45 | INFO     | app.main:startup_event:33 - Initializing Nalam AI Backend...
+2026-02-07 22:58:45 | WARNING  | app.main:startup_event:38 - CRITICAL: Missing required API keys: OPENAI_API_KEY
+2026-02-07 22:58:45 | WARNING  | app.main:startup_event:39 - Please update your .env file to enable full AI functionality.
+2026-02-07 22:58:45 | INFO     | app.main:startup_event:43 - Optional Pinecone Status: Not Configured
+2026-02-07 23:32:39 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 23:32:39 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 23:32:39 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.
+2026-02-07 23:32:46 | INFO     | app.llm.llm_client:__init__:15 - Initialized LLMClient with model: gpt-4-turbo-preview
+2026-02-07 23:32:46 | WARNING  | app.llm.llm_client:__init__:17 - OPENAI_API_KEY is not set. LLM calls will fail.
+2026-02-07 23:32:46 | WARNING  | app.rag.retriever:__init__:10 - Retriever: Pinecone NOT configured. Using fallback context.

@@ -1,0 +1,100 @@
+﻿\build-ideal-tree.js:
+181:7)
+npm verbose stack    
+ at async 
+Promise.all (index 1)
+npm verbose stack    
+ at async 
+Arborist.reify 
+(C:\Program Files\nod
+ejs\node_modules\npm\
+node_modules\@npmcli\
+arborist\lib\arborist
+\reify.js:131:5)
+npm verbose stack    
+ at async 
+Install.exec 
+(C:\Program Files\nod
+ejs\node_modules\npm\
+lib\commands\install.
+js:150:5)
+npm verbose stack    
+ at async Npm.exec 
+(C:\Program Files\nod
+ejs\node_modules\npm\
+lib\npm.js:207:9)
+npm verbose stack    
+ at async 
+module.exports 
+(C:\Program Files\nod
+ejs\node_modules\npm\
+lib\cli\entry.js:74:5
+)
+npm error code 
+ERESOLVE
+npm error ERESOLVE 
+unable to resolve 
+dependency tree
+npm error
+npm error While 
+resolving: 
+my-project@0.1.0
+npm error Found: 
+react@19.2.4
+npm error 
+node_modules/react
+npm error   
+react@"^19" from the 
+root project
+npm error
+npm error Could not 
+resolve dependency:
+npm error peer 
+react@"^16.8.0 || 
+^17.0.0 || ^18.0.0" 
+from react-day-picker
+@8.10.1
+npm error node_module
+s/react-day-picker
+npm error   react-day
+-picker@"8.10.1" 
+from the root project
+npm error
+npm error Fix the 
+upstream dependency 
+conflict, or retry
+npm error this 
+command with --force 
+or --legacy-peer-deps
+npm error to accept 
+an incorrect (and 
+potentially broken) 
+dependency 
+resolution.
+npm error
+npm error
+npm error For a full 
+report see:
+npm error C:\Users\ms
+dmu\AppData\Local\npm
+-cache\_logs\2026-02-
+07T17_47_25_954Z-eres
+olve-report.txt
+npm verbose cwd C:\Us
+ers\msdmu\Sentari\fro
+ntend
+npm verbose os 
+Windows_NT 10.0.22631
+npm verbose node 
+v22.17.1
+npm verbose npm  
+v10.9.2
+npm verbose exit 1
+npm verbose code 1
+npm error A complete 
+log of this run can 
+be found in: C:\Users
+\msdmu\AppData\Local\
+npm-cache\_logs\2026-
+02-07T17_47_25_954Z-d
+ebug-0.log
